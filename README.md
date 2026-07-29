@@ -1,6 +1,6 @@
 # Flight Delay Prediction with PySpark
 
-Predicting U.S. flight departure delays (>15 minutes) on 5.6M+ flight records using a distributed machine learning pipeline built entirely in PySpark.
+Predicting U.S. flight departure delays (>15 minutes) on 6M+ flight records using a distributed machine learning pipeline built entirely in PySpark.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/REPO/blob/main/Flight_Delay_Prediction.ipynb)
 
